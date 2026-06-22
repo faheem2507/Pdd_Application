@@ -1,0 +1,6 @@
+{
+  "name": "AI Fake Product Identifier & Verifier",
+  "description": "An AI-powered anti-counterfeit system that verifies product authenticity using serialized secure QR codes and multimodal computer vision analysis.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
